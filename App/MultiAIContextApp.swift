@@ -13,7 +13,7 @@ struct MultiAIContextApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
-                .modelContainer(for: [MemoryItem.self])
+                .modelContainer(for: [MemoryItem.self, ProjectItem.self])
         }
     }
 }

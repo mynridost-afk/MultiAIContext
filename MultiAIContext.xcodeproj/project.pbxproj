@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		69E93A302F4A3DFA000A23D8 /* ProjectItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69E93A2F2F4A3DFA000A23D8 /* ProjectItem.swift */; };
 		69FA638E2F499B6A00688CE6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69DEF09B2F49978000D33B7C /* ContentView.swift */; };
 		69FA638F2F499B6A00688CE6 /* DePersonalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69DEF0992F49975300D33B7C /* DePersonalizer.swift */; };
 		69FA63902F499B6A00688CE6 /* AIModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69DEF0982F49974800D33B7C /* AIModel.swift */; };
@@ -46,6 +47,7 @@
 		69DEF09B2F49978000D33B7C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		69DEF09C2F49981000D33B7C /* Secrets.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Secrets.plist; sourceTree = "<group>"; };
 		69DEF09D2F49984800D33B7C /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
+		69E93A2F2F4A3DFA000A23D8 /* ProjectItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectItem.swift; sourceTree = "<group>"; };
 		69FA63952F49B96900688CE6 /* MemoryBankView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryBankView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -109,6 +111,7 @@
 		69DEF0932F49971500D33B7C /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				69E93A2F2F4A3DFA000A23D8 /* ProjectItem.swift */,
 				69DEF0942F49972000D33B7C /* MemoryItem.swift */,
 			);
 			path = Models;
@@ -277,6 +280,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				69FA638E2F499B6A00688CE6 /* ContentView.swift in Sources */,
+				69E93A302F4A3DFA000A23D8 /* ProjectItem.swift in Sources */,
 				69FA638F2F499B6A00688CE6 /* DePersonalizer.swift in Sources */,
 				69FA63962F49B96900688CE6 /* MemoryBankView.swift in Sources */,
 				69FA63902F499B6A00688CE6 /* AIModel.swift in Sources */,
